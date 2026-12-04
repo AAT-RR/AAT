@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.5.9** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: Windows 1.6.0 · macOS 1.5.9** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,8 +10,8 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.5.9.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.5.9/AAT_Pro_Setup_1.5.9.exe) — Windows installer | You can install software on the PC (32.3 MB) |
-| [`AAT_Pro_Portable_1.5.9.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.5.9/AAT_Pro_Portable_1.5.9.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (40.3 MB) |
+| [`AAT_Pro_Setup_1.6.0.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.6.0/AAT_Pro_Setup_1.6.0.exe) — Windows installer | You can install software on the PC (31.7 MB) |
+| [`AAT_Pro_Portable_1.6.0.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.6.0/AAT_Pro_Portable_1.6.0.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (39.0 MB) |
 | [`AAT_Pro_1.5.9_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.5.9/AAT_Pro_1.5.9_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (45.6 MB) |
 | [`AAT_Pro_1.5.9_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.5.9/AAT_Pro_1.5.9_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (41.6 MB) |
 
@@ -25,9 +25,18 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 - **Analyse** with FFT, spectrogram, THD, Rub & Buzz, tonal noise (Tonal Teams), histogram, waveform statistics and more.
 - **Compare channels and files** — Tonal Noise and Scan Test work on several channels or files at once, with PASS/FAIL tables.
 - **Phase and delay** — Intel Channel Phase, Multichannel Check (delay, polarity, microphone position, channel matching, room RT60), and Locate Speaker.
-- **Production checks** — Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
+- **Production checks** — Band Check (Windows 1.6.0), Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
 - **Design simulators** — Isolation Chamber Sim and DOA Phase Budget Sim. These are estimates, not product data.
 - **Reports** — save plots as images, data as CSV, and several results as one PDF.
+
+## What's new in 1.6.0 (Windows)
+
+The Mac version stays at 1.5.9 for now.
+
+- **Tools > Band Check**: OK/NG judging of the peak or the area (energy sum) in frequency bands; limits learned from good parts, batch judging of WAV files, limits per product as CSV.
+- **Plot FFT**: order analysis at constant speed (enter the RPM), phase spectrum for one, two or many channels with an Averaged STFT mode, a time slider and Copy Image.
+- **Update notice**: reads `version.json` from the website at most once a day, or on **Help > Check for Updates**; downloads nothing and can be switched off.
+- **Fixes**: tick boxes visible on the dark theme; files with non-English names can be opened and saved (Windows 10 1903 or later).
 
 ## What's new in 1.5.9
 
