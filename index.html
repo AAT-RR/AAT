@@ -570,7 +570,7 @@
         <h4>Option A — Installer</h4>
         <ol>
           <li>Double-click <span class="val">AAT_Pro_Setup_1.6.2.exe</span>.</li>
-          <li>If Windows shows <em>"Windows protected your PC"</em> (SmartScreen), click <strong>More info → Run anyway</strong> — the installer is not code-signed. If there is no <em>Run anyway</em> button (some company PCs, or Windows 11 with Smart App Control on), ask your IT department to allow the file.</li>
+          <li>If Windows shows <em>"Windows protected your PC"</em> (SmartScreen), click <strong>More info → Run anyway</strong> — the installer is not code-signed. No <em>More info</em> link? See <a href="#win-first-run">Windows: first start</a>.</li>
           <li>Follow the wizard. It installs for the current user only (under <span class="val">%LOCALAPPDATA%\Programs\AAT Pro</span>), so no administrator password is asked for.</li>
           <li>Start <strong>AAT Pro</strong> from the Start menu or the desktop.</li>
         </ol>
@@ -585,6 +585,28 @@
           <li>Open the extracted folder and double-click <span class="val">AAT_Pro.exe</span>.</li>
         </ol>
         <p><strong>Nothing to clean up:</strong> the portable version writes nothing to the registry. To remove it, delete the folder.</p>
+      </div>
+    </div>
+
+    <h3 class="sub-head" id="win-first-run">Windows: first start</h3>
+    <div class="note">AAT Pro is not signed with a commercial code-signing certificate. Because of this, the first time you open it Windows may show <em>"Windows protected your PC"</em> (SmartScreen). Use the method that matches what you see — you only need to do this once for each file you download.</div>
+    <div class="grid-2">
+      <div class="card">
+        <h4>The message has a "More info" link</h4>
+        <ol>
+          <li>Click <strong>More info</strong>.</li>
+          <li>Click <strong>Run anyway</strong>.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>The message only has "Don't run"</h4>
+        <ol>
+          <li>Click <strong>Don't run</strong> to close the message.</li>
+          <li>Right-click the blocked file (<span class="val">AAT_Pro.exe</span> or the setup file) and choose <strong>Properties</strong>.</li>
+          <li>At the bottom of the <strong>General</strong> tab, tick <strong>Unblock</strong>, then click <strong>Apply</strong> and <strong>OK</strong>.</li>
+          <li>Run the file again.</li>
+        </ol>
+        <p><strong>No <em>Unblock</em> box, or still blocked?</strong> Some company PCs and Windows 11 with Smart App Control do not allow this. Ask your IT department to allow the file, or contact <a href="#support">Support</a>.</p>
       </div>
     </div>
 
@@ -966,7 +988,7 @@
     <div class="table-wrap">
       <table class="simple">
         <tr><th>Problem</th><th>What to do</th></tr>
-        <tr><td>"Windows protected your PC" when starting the installer or the program</td><td>The files are not code-signed. Click <strong>More info → Run anyway</strong>. For the portable version, tick <strong>Unblock</strong> in the zip's <em>Properties</em> before extracting. Without a <em>Run anyway</em> button, ask your IT department.</td></tr>
+        <tr><td>"Windows protected your PC" when starting the installer or the program</td><td>The files are not code-signed. Click <strong>More info → Run anyway</strong>. If the message only has <em>Don't run</em>, see <a href="#win-first-run">Windows: first start</a>. For the portable version, tick <strong>Unblock</strong> in the zip's <em>Properties</em> before extracting.</td></tr>
         <tr><td>Portable version does not start, or recordings fail to save</td><td>Make sure the folder was fully extracted (not run from inside the zip) and is somewhere you can write to, e.g. Desktop or Documents.</td></tr>
         <tr><td>No input device / no sound</td><td>Connect the device first, then <strong>Tools → Refresh Audio Devices</strong>. Check Windows sound settings and microphone privacy permissions.</td></tr>
         <tr><td>Charts are slow with many channels</td><td>Normal for very long recordings with many channels; select fewer channels or set a shorter <strong>Select Time Range…</strong>.</td></tr>
