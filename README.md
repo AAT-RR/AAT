@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.8.4 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: 1.8.5 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,10 +10,10 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.8.4.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.4/AAT_Pro_Setup_1.8.4.exe) — Windows installer | You can install software on the PC (16.8 MB) |
-| [`AAT_Pro_Portable_1.8.4.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.4/AAT_Pro_Portable_1.8.4.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (21.1 MB) |
-| [`AAT_Pro_1.8.4_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.4/AAT_Pro_1.8.4_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (37.3 MB) |
-| [`AAT_Pro_1.8.4_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.4/AAT_Pro_1.8.4_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (33.3 MB) |
+| [`AAT_Pro_Setup_1.8.5.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.5/AAT_Pro_Setup_1.8.5.exe) — Windows installer | You can install software on the PC (16.8 MB) |
+| [`AAT_Pro_Portable_1.8.5.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.5/AAT_Pro_Portable_1.8.5.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (21.2 MB) |
+| [`AAT_Pro_1.8.5_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.5/AAT_Pro_1.8.5_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (37.5 MB) |
+| [`AAT_Pro_1.8.5_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.5/AAT_Pro_1.8.5_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (33.4 MB) |
 
 The two Windows files contain the same program; you only need one. Windows 10 or 11, 64-bit, no administrator rights needed. The Mac version is not signed with an Apple developer certificate, so the first start needs one extra step — see the [Mac first-start instructions](https://aat-rr.github.io/AAT/#mac-first-run).
 
@@ -28,6 +28,16 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 - **Production checks** — Speech Test, Band Check, Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
 - **Design simulators** — Isolation Chamber Sim and DOA Phase Budget Sim. These are estimates, not product data.
 - **Reports** — save plots as images, data as CSV, and several results as one PDF.
+
+## What's new in 1.8.5
+
+- **Isolation Chamber Sim**: **Pop Out** opens the 3D box view in a window of its own, larger and still linked to the settings. A **Suggested minimum box size** for your product and the measuring distance can be taken into the box. A **Door**, whose opening follows the product size, is drawn in the 3D box and counted in the isolation. The Field quality page scrolls instead of laying text over the chart. The simulation remembers its settings between runs and can be reset to the start values.
+- **Isolation Chamber Sim, Wave tab**: animates the field (standing wave and pulse with reflections), shows how much is reflected, has a reflections-only view, a frequency sweep, a row of microphones, sound paths with running pulses in the 3D box, a deviation map and **Save GIF**.
+- **Recording**: **Record until I press Stop** (on by default); the Record button becomes **Stop** while recording.
+- **Loaded Files**: right-click a file to **Play** it or to **Show in Folder**.
+- **Playback**: Play and Loop sit above the waveform, a click on the waveform moves the red playhead there, and the new **Record & Play** menu has **Playback Speed** (0.25x to 2x).
+- **Stereo files**: a stereo file opens on **All Channels** in the Channel box.
+- **Menus**: the home-page buttons are also in the File and Edit menus.
 
 ## What's new in 1.8.4
 
