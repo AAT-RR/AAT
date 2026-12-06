@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.7.1 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: 1.8.4 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,10 +10,10 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.7.1.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.7.1/AAT_Pro_Setup_1.7.1.exe) — Windows installer | You can install software on the PC (26.3 MB) |
-| [`AAT_Pro_Portable_1.7.1.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.7.1/AAT_Pro_Portable_1.7.1.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (30.6 MB) |
-| [`AAT_Pro_1.7.1_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.7.1/AAT_Pro_1.7.1_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (46.8 MB) |
-| [`AAT_Pro_1.7.1_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.7.1/AAT_Pro_1.7.1_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (42.8 MB) |
+| [`AAT_Pro_Setup_1.8.4.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.4/AAT_Pro_Setup_1.8.4.exe) — Windows installer | You can install software on the PC (16.8 MB) |
+| [`AAT_Pro_Portable_1.8.4.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.4/AAT_Pro_Portable_1.8.4.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (21.1 MB) |
+| [`AAT_Pro_1.8.4_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.4/AAT_Pro_1.8.4_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (37.3 MB) |
+| [`AAT_Pro_1.8.4_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.4/AAT_Pro_1.8.4_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (33.3 MB) |
 
 The two Windows files contain the same program; you only need one. Windows 10 or 11, 64-bit, no administrator rights needed. The Mac version is not signed with an Apple developer certificate, so the first start needs one extra step — see the [Mac first-start instructions](https://aat-rr.github.io/AAT/#mac-first-run).
 
@@ -21,13 +21,49 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 
 ## What AAT Pro does
 
-- **Load, record and play** WAV files; multi-channel recordings (16 channels and more), dragged in as files or whole folders.
+- **Load, record and play** WAV and FLAC files (MP3 and OGG for listening and viewing); multi-channel recordings (16 channels and more), dragged in as files or whole folders.
 - **Analyse** with FFT, spectrogram, THD, Rub & Buzz, tonal noise (Tonal Teams), histogram, waveform statistics and more.
 - **Compare channels and files** — Tonal Noise and Scan Test work on several channels or files at once, with PASS/FAIL tables.
 - **Phase and delay** — Intel Channel Phase, Multichannel Check (delay, polarity, microphone position, channel matching, room RT60), and Locate Speaker.
-- **Production checks** — Band Check, Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
+- **Production checks** — Speech Test, Band Check, Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
 - **Design simulators** — Isolation Chamber Sim and DOA Phase Budget Sim. These are estimates, not product data.
 - **Reports** — save plots as images, data as CSV, and several results as one PDF.
+
+## What's new in 1.8.4
+
+- **Time as h:mm:ss**: the **Time** button beside the waveform switches its axis between seconds and hours:minutes:seconds.
+- **Stereo views**: while two channels are heard left and right, the Bars and LED views show them side by side.
+- **Memory**: playing one channel of a long recording takes half the memory it took in 1.8.3.
+- **Windows open on one screen**: the program starts maximized, fits a laptop screen, and tool windows no longer open across two screens.
+- **Help > Computer Information** (new): system, processor, memory and screens of this computer.
+- **3D Waterfall**: draws the whole file to begin with (also in Export Report), shows how long it is and has a **Whole File** button. Long computations show a progress bar with the time left and **Cancel**, and need much less memory.
+- **macOS** moves from 1.7.1 to 1.8.4 and includes all the changes listed here.
+
+## What's new in 1.8.3
+
+- **On the Mac**: M4A, AIFF and CAF files load too; AAC and other lossy codings are treated like MP3.
+- **Stereo playback**: with **All Channels** and two channels ticked, the first plays on the left speaker and the second on the right. The line at the bottom right says whether two-channel audio is really stereo.
+- **Fixes and details**: long file names scroll above the charts instead of widening the window; WAV files in the extensible format are read.
+
+## What's new in 1.8.2
+
+- **Long recordings**: a large file is asked about before it is loaded (all of it or a part), loading and analysis can be cancelled, and the program can be closed during an analysis.
+- **Much less memory**: a loaded file takes about the size of its samples once. A 30 minute stereo MP3 needed 2.6 GB at its peak and now needs 0.7 GB.
+- **Save Image**: available on the popped-out chart and on the analysis windows. Saved pictures carry the faint AAT emblem in the upper right corner.
+
+## What's new in 1.8.1
+
+- **Tools > Speech Test** (new): STOI, speech level, noise, SNR and frequency response of recordings against the speech file that was played, or comparisons between recordings without one.
+- **Chart axis ranges**: double-click an axis to type its range; it is remembered, and **Auto** brings back the full range.
+- **While playing**: live spectrum, bar and LED views in octave-fraction bands with peak hold, **A/B listening** between two loaded files, and switching the channel.
+- **Convert Audio Format**: starts with the loaded files.
+
+## What's new in 1.8.0
+
+- **FLAC, MP3 and OGG Vorbis**: these files load beside WAV. MP3 and OGG are lossy: they play and show on the charts, and the tools that judge or measure do not run on them.
+- **Tools > Convert Audio Format** (new): to WAV or MP3, several files at once.
+- **Pop Out**: draws one chart per channel when several channels are shown, with a common scale and linked zoom.
+- **Smaller packages**: the video tours are no longer inside them; the user guide links to them on this website.
 
 ## What's new in 1.7.1
 
@@ -77,9 +113,9 @@ For a license key, questions or bug reports, contact Renee at [reneeaat@gmail.co
 
 ## Open-source software
 
-AAT Pro uses the Qt libraries under the GNU Lesser General Public License, version 3: Qt 6.11.1 in the Windows version (from 1.7.0) and Qt 6.12.0 in the Mac version (from 1.7.1). Details, including how to replace the libraries and where to get their source code, are in the [Open-source software section of the website](https://aat-rr.github.io/AAT/#open-source), the [Windows third-party notices](https://aat-rr.github.io/AAT/guide/third_party_notices.html) and the [Mac third-party notices](https://aat-rr.github.io/AAT/guide/third_party_notices_mac.html).
+AAT Pro uses the Qt libraries under the GNU Lesser General Public License, version 3: Qt 6.11.1 in the Windows version (from 1.7.0) and Qt 6.12.0 in the Mac version (from 1.7.1). MP3 files are written with LAME 4.0 (Windows from 1.8.0, Mac from 1.8.4), and the Mac packages also carry mpg123 1.34.1, both under the GNU Library / Lesser General Public License. Details, including how to replace the libraries and where to get their source code, are in the [Open-source software section of the website](https://aat-rr.github.io/AAT/#open-source), the [Windows third-party notices](https://aat-rr.github.io/AAT/guide/third_party_notices.html) and the [Mac third-party notices](https://aat-rr.github.io/AAT/guide/third_party_notices_mac.html).
 
-Qt source code: [qtbase 6.11.1](https://download.qt.io/official_releases/qt/6.11/6.11.1/submodules/qtbase-everywhere-src-6.11.1.tar.xz), [qtsvg 6.11.1](https://download.qt.io/official_releases/qt/6.11/6.11.1/submodules/qtsvg-everywhere-src-6.11.1.tar.xz), [qtimageformats 6.11.1](https://download.qt.io/official_releases/qt/6.11/6.11.1/submodules/qtimageformats-everywhere-src-6.11.1.tar.xz), [qtbase 6.12.0](https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz), [qtsvg 6.12.0](https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz)
+Source code: [LAME 4.0](https://downloads.sourceforge.net/project/lame/lame/4.0/lame-4.0.tar.gz), [mpg123 1.34.1](https://www.mpg123.de/download/mpg123-1.34.1.tar.bz2). Qt source code: [qtbase 6.11.1](https://download.qt.io/official_releases/qt/6.11/6.11.1/submodules/qtbase-everywhere-src-6.11.1.tar.xz), [qtsvg 6.11.1](https://download.qt.io/official_releases/qt/6.11/6.11.1/submodules/qtsvg-everywhere-src-6.11.1.tar.xz), [qtimageformats 6.11.1](https://download.qt.io/official_releases/qt/6.11/6.11.1/submodules/qtimageformats-everywhere-src-6.11.1.tar.xz), [qtbase 6.12.0](https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtbase-everywhere-src-6.12.0.tar.xz), [qtsvg 6.12.0](https://download.qt.io/official_releases/qt/6.12/6.12.0/submodules/qtsvg-everywhere-src-6.12.0.tar.xz)
 
 ## Classic AAT (older version)
 
