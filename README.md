@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.8.5 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: 1.8.6 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,10 +10,10 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.8.5.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.5/AAT_Pro_Setup_1.8.5.exe) — Windows installer | You can install software on the PC (16.8 MB) |
-| [`AAT_Pro_Portable_1.8.5.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.5/AAT_Pro_Portable_1.8.5.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (21.2 MB) |
-| [`AAT_Pro_1.8.5_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.5/AAT_Pro_1.8.5_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (37.5 MB) |
-| [`AAT_Pro_1.8.5_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.5/AAT_Pro_1.8.5_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (33.4 MB) |
+| [`AAT_Pro_Setup_1.8.6.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.6/AAT_Pro_Setup_1.8.6.exe) — Windows installer | You can install software on the PC (16.9 MB) |
+| [`AAT_Pro_Portable_1.8.6.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.6/AAT_Pro_Portable_1.8.6.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (21.2 MB) |
+| [`AAT_Pro_1.8.6_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.6/AAT_Pro_1.8.6_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (37.5 MB) |
+| [`AAT_Pro_1.8.6_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.6/AAT_Pro_1.8.6_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (33.5 MB) |
 
 The two Windows files contain the same program; you only need one. Windows 10 or 11, 64-bit, no administrator rights needed. The Mac version is not signed with an Apple developer certificate, so the first start needs one extra step — see the [Mac first-start instructions](https://aat-rr.github.io/AAT/#mac-first-run).
 
@@ -28,6 +28,15 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 - **Production checks** — Speech Test, Band Check, Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
 - **Design simulators** — Isolation Chamber Sim and DOA Phase Budget Sim. These are estimates, not product data.
 - **Reports** — save plots as images, data as CSV, and several results as one PDF.
+
+## What's new in 1.8.6
+
+- **Isolation Chamber Sim, Wave tab**: scrolls on small screens, its text no longer lies over the picture, it has a colour bar with an explanation, and **Pop Out** opens the whole Wave tab in a window of its own.
+- **Isolation Chamber Sim, table**: a table under the product (material, thickness, openings) with its reflection and resonance estimate.
+- **Isolation Chamber Sim, measured curves**: **Import a measured curve** on the Field quality page (deviation) and on the Isolation page (isolation, including 1/3-octave report labels such as 1k25); an example is in <span class="mono">doc/examples/measured_isolation_sample.csv</span>. With **Wall unknown** the measured isolation replaces the model: the wall is locked and an equivalent wall is derived.
+- **Isolation Chamber Sim, files**: a calibration file <span class="mono">chamber_calibration.ini</span> next to the saved settings; examples of your own wall structures; **Save / Load box file** keeps the whole box in one .ini file.
+- **Play Next File Automatically**: in the **Record & Play** menu: loaded files play one after another.
+- **Messages**: a tool that lacks what it needs says so in a message box, not only in the status bar.
 
 ## What's new in 1.8.5
 
