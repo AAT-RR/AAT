@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.8.7 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: 1.8.8 (Windows), 1.8.7 (macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,8 +10,8 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.8.7.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.7/AAT_Pro_Setup_1.8.7.exe) — Windows installer | You can install software on the PC (19.3 MB) |
-| [`AAT_Pro_Portable_1.8.7.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.7/AAT_Pro_Portable_1.8.7.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (23.6 MB) |
+| [`AAT_Pro_Setup_1.8.8.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.8/AAT_Pro_Setup_1.8.8.exe) — Windows installer | You can install software on the PC (19.3 MB) |
+| [`AAT_Pro_Portable_1.8.8.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.8/AAT_Pro_Portable_1.8.8.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (23.7 MB) |
 | [`AAT_Pro_1.8.7_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.7/AAT_Pro_1.8.7_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (40.1 MB) |
 | [`AAT_Pro_1.8.7_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.8.7/AAT_Pro_1.8.7_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (36.0 MB) |
 
@@ -28,6 +28,21 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 - **Production checks** — Speech Test, Band Check, Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
 - **Design simulators** — Isolation Chamber Sim and DOA Phase Budget Sim. These are estimates, not product data.
 - **Reports** — save plots as images, data as CSV, and several results as one PDF.
+
+## What's new in 1.8.8 (Windows)
+
+The macOS version is still 1.8.7; its changes are listed below.
+
+- **Tools > Intel Channel Phase** (inter-channel phase against a reference channel):
+  - **Delay check and Summary:** the Summary table says when the measured delay is unclear (a second delay fits almost as well) and shows the lowest coherence of each curve; the delay can be measured in a band only.
+  - **Repeatability:** with several files loaded, a table shows how much the phase and the delay differ between the runs.
+  - **Settings window:** a **Reference channel** drop-down (it starts on the reference you chose last time), **Set the frequency spacing** (for example 10 Hz = 4800 points at 48 kHz), **Overlap** (0-95 %) and **Window** (Blackman, or 4-term Blackman-Harris as in SoundCheck), and **Hide frequencies with low coherence** with a threshold.
+  - **Result window:** wrapped / unwrapped phase can be switched after the run; **Show: Phase / Coherence / SNR (dB)**; **Ch N only** draws one channel across all files; a legend list for runs with many curves.
+  - **Octave bands:** the phase can be averaged in octave bands (1/3, 1/6, 1/12, 1/24 or 1/48 octave) between a start and an end frequency, to match SoundCheck's log resolution.
+  - **Legend list:** with many curves (more than 8), the legend of the main charts, Plot FFT, Histogram and Waveform Statistics moves to a scrollable list on the right; the **Legend** button shows or hides it.
+  - Faster: the channels are computed side by side on all CPU cores.
+
+---
 
 ## What's new in 1.8.7
 
