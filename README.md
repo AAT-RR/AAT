@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.9.3 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: 1.9.4 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,10 +10,10 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.9.3.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_Setup_1.9.3.exe) — Windows installer | You can install software on the PC (19.5 MB) |
-| [`AAT_Pro_Portable_1.9.3.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_Portable_1.9.3.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (24.2 MB) |
-| [`AAT_Pro_1.9.3_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_1.9.3_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (41 MB) |
-| [`AAT_Pro_1.9.3_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_1.9.3_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (37 MB) |
+| [`AAT_Pro_Setup_1.9.4.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.4/AAT_Pro_Setup_1.9.4.exe) — Windows installer | You can install software on the PC (19.5 MB) |
+| [`AAT_Pro_Portable_1.9.4.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.4/AAT_Pro_Portable_1.9.4.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (24.2 MB) |
+| [`AAT_Pro_1.9.4_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.4/AAT_Pro_1.9.4_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (41 MB) |
+| [`AAT_Pro_1.9.4_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.4/AAT_Pro_1.9.4_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (37 MB) |
 
 The two Windows files contain the same program; you only need one. Windows 10 or 11, 64-bit, no administrator rights needed. The Mac version is not signed with an Apple developer certificate, so the first start needs one extra step — see the [Mac first-start instructions](https://aat-rr.github.io/AAT/#mac-first-run).
 
@@ -22,12 +22,22 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 ## What AAT Pro does
 
 - **Load, record and play** WAV and FLAC files (MP3 and OGG for listening and viewing); multi-channel recordings (16 channels and more), dragged in as files or whole folders.
-- **Analyse** with FFT, spectrogram, THD, Rub & Buzz, tonal noise (Tonal Teams), histogram, waveform statistics and more.
+- **Analyse** with FFT, spectrogram, THD, Rub & Buzz, tonal noise (Tonal Teams), histogram, waveform statistics, channel crosstalk and more.
 - **Compare channels and files** — Tonal Noise and Scan Test work on several channels or files at once, with PASS/FAIL tables.
 - **Phase and delay** — Intel Channel Phase, Multichannel Check (delay, polarity, microphone position, channel matching, room RT60), and Locate Speaker.
 - **Production checks** — Speech Test, Band Check, Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
 - **Design simulators** — Isolation Chamber Sim and DOA Phase Budget Sim. These are estimates, not product data.
 - **Reports** — save plots as images, data as CSV, and several results as one PDF.
+
+
+## What's new in 1.9.4 (Windows and macOS)
+
+- **Crosstalk (new, Tools menu):** channel-to-channel leakage of a multi-channel recording in which the channels were driven one at a time, as a coloured matrix with a timeline, spectra, an optional limit and CSV export.
+- **Realtime Spectrum:** calibration with a choice of calibrator (94 / 114 dB and your own) and a tone check; units dBFS, dB SPL and dBA; octave smoothing; the five highest peaks with labels; Pause; THD+N; an input-device list inside the window.
+- **Home page:** one Check Mic button checks both microphones when Record 2 Mics is ticked.
+- **Computer Information** opens the recordings, settings and log folders with one click. On the Mac, recordings are saved in Documents/AAT/recordings.
+
+---
 
 ## What's new in 1.9.3 (Windows and macOS)
 
