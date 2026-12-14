@@ -425,7 +425,8 @@
     <nav>
       <div class="toc-group-label">Start here</div>
       <a href="#install">Install, Update &amp; Files</a>
-      <a class="sub-link" href="#whats-new">&nbsp;What's new in 1.9.2</a>
+      <a class="sub-link" href="#whats-new">&nbsp;What's new in 1.9.3</a>
+      <a class="sub-link" href="#whats-new-192">&nbsp;What's new in 1.9.2</a>
       <a class="sub-link" href="#whats-new-191">&nbsp;What's new in 1.9.1</a>
       <a class="sub-link" href="#whats-new-190">&nbsp;What's new in 1.9.0</a>
       <a href="#core-workflow">Core Workflow</a>
@@ -490,6 +491,7 @@
       <a class="sub-link" href="#design-materials-reference">&nbsp;Isolation Materials &amp; Equipment Reference</a>
       <a href="#help">Help</a>
       <a href="#claude-mcp">Claude (AatCli)</a>
+      <a class="sub-link" href="#claude-use">&nbsp;Examples</a>
     </nav>
   </aside>
 
@@ -537,7 +539,12 @@
       </div>
       <div class="note"><strong>Keep the folder together.</strong> Do not copy <span class="mono">AAT_Pro.exe</span> somewhere else on its own; make a shortcut to it instead. If Windows says the program cannot start because <em>its side-by-side configuration is incorrect</em>, or that a DLL is missing, files are missing from the folder: unzip the portable package again, or run the installer again.</div>
 
-      <h3 class="sub-head" id="whats-new">What's new in 1.9.2</h3>
+      <h3 class="sub-head" id="whats-new">What's new in 1.9.3</h3>
+      <ul>
+        <li><strong><a href="#claude-mcp">Connecting Claude is one step</a>:</strong> the installer has a tick box that does it; the portable version has Connect_to_Claude.bat to double-click. Uninstalling, or Disconnect_from_Claude.bat, removes only that copy's connection. In the program, <span class="mono">Help &gt; Connect to Claude...</span> does the same, and the portable and macOS versions ask once at first start.</li>
+      </ul>
+
+      <h3 class="sub-head" id="whats-new-192">What's new in 1.9.2</h3>
       <ul>
         <li><strong><a href="#core-ai-summary">AI Summary (experimental)</a>:</strong> a button on the home page reads the loaded files and says what each one is, what to look at and the figures per channel, with links that open the matching tool. A hint, not a PASS / FAIL result.</li>
         <li><strong>Good / Bad memory:</strong> mark recordings Good or Bad in a category; later files of that category are compared with them.</li>
@@ -1765,19 +1772,98 @@ Air noise,4000,8000,,-40.3</pre>
     <section class="chapter" id="claude-mcp">
       <h2>Claude integration (AatCli) <span class="menu-tag">optional</span></h2>
       <p>Next to <span class="mono">AAT_Pro.exe</span> there is a second program, <span class="mono">AatCli.exe</span> (it reads WAV files; its judging and measuring tools refuse a WAV made from lossy audio). It has no window: it is an MCP server that lets Claude (Claude Code or Claude Desktop) run AAT Pro analyses on your WAV files and the Isolation Chamber Sim, and draw plots, without opening this application. It uses the same license / trial state as AAT Pro.</p>
+      <p><strong>Connecting it (once per PC; Claude Code or Claude Desktop must be installed).</strong></p>
+      <ul>
+        <li><strong>Installed version:</strong> leave <span class="mono">Connect AAT Pro to Claude</span> ticked while installing, then restart Claude.</li>
+        <li><strong>Portable version:</strong> unzip to a fixed folder and double-click <span class="mono">Connect_to_Claude.bat</span>, then restart Claude. Do it again after moving or renaming the folder.</li>
+        <li><strong>From the program (Windows and macOS):</strong> <span class="mono">Help &gt; Connect to Claude...</span>; <span class="mono">Help &gt; Disconnect from Claude...</span> removes the connection. The portable and macOS versions also ask once at first start.</li>
+      </ul>
+      <p>A PC has one <span class="mono">aat-pro</span> connection: the copy connected last is the one Claude uses. In Claude, ask for it by name (&ldquo;use aat-pro to ...&rdquo;) to be sure it is used.</p>
       <div class="table-wrap">
         <table class="simple">
           <thead><tr><th>Command</th><th>What it does</th></tr></thead>
           <tbody>
             <tr><td class="item-name"><span class="mono">AatCli register</span></td><td>Connects AatCli to Claude Code and Claude Desktop (writes their MCP configuration, pointing at this copy of AatCli.exe). Restart Claude afterwards; a running Claude only sees new tools after a restart.</td></tr>
-            <tr><td class="item-name"><span class="mono">AatCli unregister</span></td><td>Removes the connection again.</td></tr>
+            <tr><td class="item-name"><span class="mono">AatCli unregister</span></td><td>Removes the connection again. With <span class="mono">--this-copy</span> only if Claude starts this copy (the uninstaller does that).</td></tr>
             <tr><td class="item-name"><span class="mono">AatCli mcp</span></td><td>The server itself. Claude starts this by itself; you do not run it by hand.</td></tr>
           </tbody>
         </table>
       <p><strong>Production checks in Claude.</strong> <span class="mono">batch_summary</span> goes through every WAV file in a folder and lists the ones to look at first; <span class="mono">sweep_analysis</span> gives THD and Rub &amp; Buzz per channel; <span class="mono">band_check</span> judges the band limits (from AAT Pro&rsquo;s settings, or from a band set file saved per product); <span class="mono">tonal_noise</span> finds whistles and when they happen (use it on recordings without a test tone). They use the limits and settings last used in AAT Pro, so set and check those in the program first. For example: &ldquo;Go through D:\line1 and list the units to look at&rdquo;.</p>
 <p><strong>AI Summary and its memory in Claude.</strong> <span class="mono">ai_summary</span> gives the report of the <span class="mono">AI Summary</span> button for a WAV file, with what was learned in a category; <span class="mono">learned_mark</span> marks a recording good or bad with a note; <span class="mono">learned_list</span> and <span class="mono">learned_delete</span> show the examples and remove a wrong one. The memory is the same file AAT Pro uses. For example: &ldquo;Summarise D:\line1\unit.wav against PB1 sweep&rdquo;, &ldquo;Mark it bad: speaker buzz&rdquo;.</p>
 </div>
-      <p>Run the commands in a Command Prompt or PowerShell opened in the AAT Pro folder. If you move the folder, run <span class="mono">AatCli register</span> again. Typical requests to Claude: &ldquo;What are the levels in D:udio	est.wav?&rdquo;, &ldquo;Plot the spectrum of channel 2&rdquo;, &ldquo;Does this file pass the tonal-noise check?&rdquo;.</p>
+      <p>Run the commands in a Command Prompt or PowerShell opened in the AAT Pro folder. If you move the folder, run <span class="mono">AatCli register</span> again.</p>
+      <h3 class="sub-head" id="claude-use">Using it: examples</h3>
+      <p>Write what you want in your own words, in any language Claude understands, and give the <strong>full path</strong> of the file or folder (WAV files). Name the connection (&ldquo;use aat-pro&rdquo;) so that Claude uses AAT Pro's calculations instead of writing its own.</p>
+      <h3 class="sub-head">Look at a recording</h3>
+      <div class="table-wrap">
+        <table class="simple">
+          <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+          <tbody>
+            <tr><td class="item-name">&ldquo;Use aat-pro: what is in D:\line1\unit.wav?&rdquo;</td><td>Channels, sample rate, length and levels.</td></tr>
+            <tr><td class="item-name">&ldquo;Summarise D:\line1\unit.wav&rdquo;</td><td>The AI Summary report: what the recording is, what to look at, figures per channel.</td></tr>
+            <tr><td class="item-name">&ldquo;Plot the spectrum of channel 2&rdquo;</td><td>A spectrum picture and the strongest frequency.</td></tr>
+            <tr><td class="item-name">&ldquo;Give me the third-octave levels of channel 1&rdquo;</td><td>A level per band.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="sub-head">Judge a unit</h3>
+      <div class="table-wrap">
+        <table class="simple">
+          <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+          <tbody>
+            <tr><td class="item-name">&ldquo;Does this sweep pass? D:\line1\sweep.wav&rdquo;</td><td>THD and Rub &amp; Buzz per channel, PASS / FAIL against the limits set in AAT Pro.</td></tr>
+            <tr><td class="item-name">&ldquo;Check it again with THD limit 3% and Rub &amp; Buzz limit 6%&rdquo;</td><td>The same with your limits, for this question only.</td></tr>
+            <tr><td class="item-name">&ldquo;Band check this file with D:\limits\PB1.csv&rdquo;</td><td>Peak and area level per band against a band set saved by AAT Pro (Band Check &gt; Save Bands...).</td></tr>
+            <tr><td class="item-name">&ldquo;Is there a whistle between 2 kHz and 10 kHz, and when?&rdquo;</td><td>Tonal noise events with their times (for recordings without a test tone).</td></tr>
+            <tr><td class="item-name">&ldquo;Run Tonal Teams on channel 1&rdquo;</td><td>PASS / FAIL with the worst frequencies and a picture.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="sub-head">A whole folder</h3>
+      <div class="table-wrap">
+        <table class="simple">
+          <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+          <tbody>
+            <tr><td class="item-name">&ldquo;Go through D:\line1 and list the units to look at&rdquo;</td><td>Every WAV file, the ones to check first.</td></tr>
+            <tr><td class="item-name">&ldquo;Which files in D:\line1 have THD over 2%, and on which channel?&rdquo;</td><td>A list taken from the reports.</td></tr>
+            <tr><td class="item-name">&ldquo;Is the same channel always the problem?&rdquo;</td><td>Claude compares the reports of the files.</td></tr>
+            <tr><td class="item-name">&ldquo;Make a short report of this folder for the line leader, in Chinese&rdquo;</td><td>A written summary of the results.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="sub-head">Teach it good and bad</h3>
+      <div class="table-wrap">
+        <table class="simple">
+          <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+          <tbody>
+            <tr><td class="item-name">&ldquo;Mark D:\line1\good01.wav as good in category PB1 THD&rdquo;</td><td>Remembered for later comparisons (the same memory as the AI Summary).</td></tr>
+            <tr><td class="item-name">&ldquo;Mark this one bad: speaker buzz&rdquo;</td><td>Remembered with your note.</td></tr>
+            <tr><td class="item-name">&ldquo;Compare D:\line1 with the PB1 THD examples&rdquo;</td><td>Which units look like the bad ones or unlike the good ones.</td></tr>
+            <tr><td class="item-name">&ldquo;List what you remember; delete the wrong one&rdquo;</td><td>The examples, and the one you choose removed.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="sub-head">Microphone arrays and chamber</h3>
+      <div class="table-wrap">
+        <table class="simple">
+          <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+          <tbody>
+            <tr><td class="item-name">&ldquo;Delays and polarity of D:\array\mc4.wav against channel 1&rdquo;</td><td>Multichannel Check: delay, path difference and polarity per channel.</td></tr>
+            <tr><td class="item-name">&ldquo;Compare it with the golden file D:\array\golden.csv&rdquo;</td><td>PASS / FAIL per channel.</td></tr>
+            <tr><td class="item-name">&ldquo;The mics are at (0,0,0), (20,0,0), ... mm. Where is the speaker?&rdquo;</td><td>Direction or position of the source from the delays.</td></tr>
+            <tr><td class="item-name">&ldquo;How much does the default chamber wall reduce noise at 1 kHz?&rdquo;</td><td>Isolation Chamber Sim estimate.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="sub-head">Good to know</h3>
+      <ul>
+        <li><strong>Did it use AAT Pro?</strong> Claude shows the tool it calls (for example <span class="mono">aat-pro: sweep_analysis</span>). If no tool call appears, the numbers are not AAT Pro's: say &ldquo;use aat-pro&rdquo;.</li>
+        <li><strong>Limits and settings</strong> are the ones last used in AAT Pro. Set them in the program first.</li>
+        <li><strong>PASS / FAIL</strong> comes only from the tools that have limits. The AI Summary and the good / bad memory are hints.</li>
+        <li><strong>Check what Claude writes</strong> before acting on it: it can misread a result. Ask it to quote the values, or open the file in AAT Pro.</li>
+        <li><strong>Your files:</strong> AatCli reads them on your PC and does not change them; what a tool returns is sent to Claude as part of your conversation. Follow your company's rules for product data.</li>
+        <li>A large folder takes a few seconds per file.</li>
+      </ul>
     </section>
 
     <footer>AAT Pro &mdash; Audio Analysis Tool. This guide covers the menu bar as of the current build; individual dialogs may show additional inline hints not repeated here.</footer>

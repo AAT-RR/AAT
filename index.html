@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>AAT Pro — Audio Analysis Tool</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="AAT Pro 1.9.2 — record, view and analyse audio on Windows and macOS: FFT, spectrogram, THD, Rub & Buzz, tonal noise, DOA and more.">
+<meta name="description" content="AAT Pro 1.9.3 — record, view and analyse audio on Windows and macOS: FFT, spectrogram, THD, Rub & Buzz, tonal noise, DOA and more.">
 <link rel="icon" type="image/png" href="aat_pro_icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 
@@ -439,6 +439,7 @@
     <nav aria-label="Sections">
       <a href="#download">Download</a>
       <a class="optional" href="#features">Features</a>
+      <a class="optional" href="#claude">Claude</a>
       <a class="optional" href="#license">License</a>
       <a class="optional" href="#history">History</a>
       <a href="guide/how_to_use.html">User Guide</a>
@@ -465,42 +466,42 @@
       <span class="badge">365-day free trial</span>
     </div>
 
-    <p class="dl-version">Latest version: <span class="mono">1.9.2</span> (Windows and macOS) · <a href="#whatsnew">What's new</a> · <a href="#history">Version history</a></p>
+    <p class="dl-version">Latest version: <span class="mono">1.9.3</span> (Windows and macOS) · <a href="#whatsnew">What's new</a> · <a href="#history">Version history</a></p>
     <div class="downloads">
       <div class="dl-card" data-os="win">
         <div class="os-row"><span class="os-chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 2.2 6.5 1.3v6.2H0zM7.3 1.2 16 0v7.5H7.3zM0 8.3h6.5v6.3L0 13.7zM7.3 8.3H16V16l-8.7-1.2z"/></svg>Windows</span><span class="for-you">For your system</span></div>
         <h3>Installer</h3>
-        <span class="size">AAT_Pro_Setup_1.9.2.exe <span class="nw">· 19.5 MB</span></span>
+        <span class="size">AAT_Pro_Setup_1.9.3.exe <span class="nw">· 19.5 MB</span></span>
         <p>You can install software on the PC. Adds Start-menu shortcuts and an uninstaller. See <a href="#win-first-run">first start on Windows</a>.</p>
         <p class="req">Windows 10 / 11, 64-bit · no admin rights</p>
-        <a class="btn" href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_Setup_1.9.2.exe">Download installer</a>
+        <a class="btn" href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_Setup_1.9.3.exe">Download installer</a>
       </div>
       <div class="dl-card" data-os="win">
         <div class="os-row"><span class="os-chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M0 2.2 6.5 1.3v6.2H0zM7.3 1.2 16 0v7.5H7.3zM0 8.3h6.5v6.3L0 13.7zM7.3 8.3H16V16l-8.7-1.2z"/></svg>Windows</span></div>
         <h3>Portable</h3>
-        <span class="size">AAT_Pro_Portable_1.9.2.zip <span class="nw">· 24.2 MB</span></span>
+        <span class="size">AAT_Pro_Portable_1.9.3.zip <span class="nw">· 24.2 MB</span></span>
         <p>Locked-down PC (no installation, no registry access, no admin rights), or run it from a USB drive. Unzip and run. See <a href="#win-first-run">first start on Windows</a>.</p>
         <p class="req">Windows 10 / 11, 64-bit · nothing to install</p>
-        <a class="btn secondary" href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_Portable_1.9.2.zip">Download portable</a>
+        <a class="btn secondary" href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_Portable_1.9.3.zip">Download portable</a>
       </div>
       <div class="dl-card" data-os="mac">
         <div class="os-row"><span class="os-chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.2 0c.1 1-.3 2-.9 2.7-.6.7-1.5 1.2-2.4 1.1-.1-1 .4-2 .9-2.6C9.4.5 10.4 0 11.2 0zm2.9 11.6c-.4.9-.6 1.3-1.1 2.1-.7 1.1-1.7 2.4-2.9 2.4-1.1 0-1.4-.7-2.9-.7s-1.8.7-2.9.7c-1.2 0-2.2-1.2-2.9-2.3C-.5 10.9-.7 7.4.5 5.6 1.3 4.3 2.6 3.6 3.9 3.6c1.3 0 2.1.7 3.2.7 1 0 1.7-.7 3.2-.7 1.1 0 2.3.6 3.1 1.7-2.8 1.5-2.3 5.4.7 6.3z"/></svg>macOS</span><span class="for-you">For your system</span></div>
         <h3>Mac</h3>
-        <span class="size">AAT_Pro_1.9.2_macOS26_arm64.dmg <span class="nw">· 40.5 MB</span></span>
+        <span class="size">AAT_Pro_1.9.3_macOS26_arm64.dmg <span class="nw">· 41 MB</span></span>
         <p>Open the disk image and drag AAT Pro into Applications. See <a href="#mac-first-run">first start on a Mac</a>.</p>
         <p class="req">Apple silicon (M1 or newer) · macOS 26 or newer</p>
-        <a class="btn" href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_1.9.2_macOS26_arm64.dmg">Download for Mac</a>
+        <a class="btn" href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_1.9.3_macOS26_arm64.dmg">Download for Mac</a>
       </div>
       <div class="dl-card" data-os="mac">
         <div class="os-row"><span class="os-chip"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.2 0c.1 1-.3 2-.9 2.7-.6.7-1.5 1.2-2.4 1.1-.1-1 .4-2 .9-2.6C9.4.5 10.4 0 11.2 0zm2.9 11.6c-.4.9-.6 1.3-1.1 2.1-.7 1.1-1.7 2.4-2.9 2.4-1.1 0-1.4-.7-2.9-.7s-1.8.7-2.9.7c-1.2 0-2.2-1.2-2.9-2.3C-.5 10.9-.7 7.4.5 5.6 1.3 4.3 2.6 3.6 3.9 3.6c1.3 0 2.1.7 3.2.7 1 0 1.7-.7 3.2-.7 1.1 0 2.3.6 3.1 1.7-2.8 1.5-2.3 5.4.7 6.3z"/></svg>macOS</span></div>
         <h3>Mac (portable)</h3>
-        <span class="size">AAT_Pro_1.9.2_macOS26_arm64_portable.zip <span class="nw">· 36.3 MB</span></span>
+        <span class="size">AAT_Pro_1.9.3_macOS26_arm64_portable.zip <span class="nw">· 37 MB</span></span>
         <p>No installation: unzip and run the included first-run helper. Good for a USB drive, or a Mac where you cannot move apps into Applications. See <a href="#install-mac">first start of the Mac portable</a>.</p>
         <p class="req">Apple silicon (M1 or newer) · macOS 26 or newer</p>
-        <a class="btn secondary" href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_1.9.2_macOS26_arm64_portable.zip">Download Mac portable</a>
+        <a class="btn secondary" href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_1.9.3_macOS26_arm64_portable.zip">Download Mac portable</a>
       </div>
     </div>
-    <p class="dl-note">The two Windows files contain exactly the same program — you only need one. License keys work on both Windows and macOS. All files and release notes are on the <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.9.2">GitHub release page</a>; changes in earlier versions are listed in the <a href="#history">version history</a>. Looking for the original AAT (Windows 32-bit / Intel Mac)? See <a href="classic.html">Classic AAT</a>.</p>
+    <p class="dl-note">The two Windows files contain exactly the same program — you only need one. License keys work on both Windows and macOS. All files and release notes are on the <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.9.3">GitHub release page</a>; changes in earlier versions are listed in the <a href="#history">version history</a>. Looking for the original AAT (Windows 32-bit / Intel Mac)? See <a href="classic.html">Classic AAT</a>.</p>
     <script>
       (function () {
         var ua = navigator.userAgent || "";
@@ -569,7 +570,7 @@
       <div class="card">
         <h4>Option A — Installer</h4>
         <ol>
-          <li>Double-click <span class="val">AAT_Pro_Setup_1.9.2.exe</span>.</li>
+          <li>Double-click <span class="val">AAT_Pro_Setup_1.9.3.exe</span>.</li>
           <li>If Windows shows <em>"Windows protected your PC"</em> (SmartScreen), click <strong>More info → Run anyway</strong> — the installer is not code-signed. No <em>More info</em> link? See <a href="#win-first-run">Windows: first start</a>.</li>
           <li>Follow the wizard. It installs for the current user only (under <span class="val">%LOCALAPPDATA%\Programs\AAT Pro</span>), so no administrator password is asked for.</li>
           <li>Start <strong>AAT Pro</strong> from the Start menu or the desktop.</li>
@@ -579,7 +580,7 @@
       <div class="card">
         <h4>Option B — Portable (no installation)</h4>
         <ol>
-          <li>Copy <span class="val">AAT_Pro_Portable_1.9.2.zip</span> to a folder you can write to — Desktop, Documents or a USB drive. Not <span class="val">C:\Program Files</span>: recordings are saved next to the program.</li>
+          <li>Copy <span class="val">AAT_Pro_Portable_1.9.3.zip</span> to a folder you can write to — Desktop, Documents or a USB drive. Not <span class="val">C:\Program Files</span>: recordings are saved next to the program.</li>
           <li>If the zip came by download or e-mail: right-click it → <strong>Properties</strong> → tick <strong>Unblock</strong> → <strong>OK</strong>.</li>
           <li>Right-click the zip → <strong>Extract All…</strong></li>
           <li>Open the extracted folder and double-click <span class="val">AAT_Pro.exe</span>.</li>
@@ -615,7 +616,7 @@
       <div class="card">
         <h4>Option C — Mac</h4>
         <ol>
-          <li>Double-click <span class="val">AAT_Pro_1.9.2_macOS26_arm64.dmg</span> and drag <strong>AAT_Pro</strong> into the <strong>Applications</strong> folder.</li>
+          <li>Double-click <span class="val">AAT_Pro_1.9.3_macOS26_arm64.dmg</span> and drag <strong>AAT_Pro</strong> into the <strong>Applications</strong> folder.</li>
           <li>Allow the app to run once, using one of the two methods <a href="#mac-first-run">below</a>. macOS may block the first start.</li>
           <li>The first time you record, macOS asks for microphone access — click <strong>Allow</strong>.</li>
         </ol>
@@ -623,7 +624,7 @@
       <div class="card">
         <h4>Option D — Mac portable (no installation)</h4>
         <ol>
-          <li>Unzip <span class="val">AAT_Pro_1.9.2_macOS26_arm64_portable.zip</span> and open the <strong>AAT Pro</strong> folder.</li>
+          <li>Unzip <span class="val">AAT_Pro_1.9.3_macOS26_arm64_portable.zip</span> and open the <strong>AAT Pro</strong> folder.</li>
           <li>Double-click <span class="val">First_Run.command</span>. macOS shows a warning that it "could not verify" the file. Click <strong>Done</strong> (do <strong>not</strong> click <em>Move to Trash</em>).</li>
           <li>Open <strong>System Settings → Privacy &amp; Security</strong>, scroll to the bottom, find the message that <em>"First_Run.command" was blocked</em>, click <strong>Open Anyway</strong> and enter your password.</li>
           <li>Double-click <span class="val">First_Run.command</span> again. AAT Pro opens. You do not need to move the app into Applications.</li>
@@ -675,6 +676,97 @@
       </table>
     </div>
     <p class="dl-note">The installer and the portable version share the same <span class="val">settings.ini</span> for the same Windows user on the same PC.</p>
+  </section>
+
+  <section class="chapter" id="claude">
+    <h2>Use it with Claude</h2>
+    <p>AAT Pro comes with a second program with no window, <span class="val">AatCli</span>. It lets <strong>Claude</strong> (Claude Code or Claude Desktop) run AAT Pro&rsquo;s analyses on your WAV files and the Isolation Chamber Sim, and draw plots, without you opening the program. You describe what you want in your own words; Claude runs the analysis and tells you the result. Claude Code or Claude Desktop must be installed on that PC. The web and phone versions of Claude cannot use it.</p>
+    <h3 class="sub-head">Connect it (once per PC)</h3>
+    <ul>
+      <li><strong>Installed version (Windows):</strong> leave <strong>Connect AAT Pro to Claude</strong> ticked while installing, then restart Claude.</li>
+      <li><strong>Portable version (Windows):</strong> unzip to a fixed folder and double-click <span class="val">Connect_to_Claude.bat</span>, then restart Claude. Do it again after moving or renaming the folder. <span class="val">Disconnect_from_Claude.bat</span> removes the connection.</li>
+      <li><strong>From the program (Windows and Mac):</strong> <strong>Help &gt; Connect to Claude...</strong>. <strong>Help &gt; Disconnect from Claude...</strong> removes it. The portable and Mac versions also ask once at the first start.</li>
+    </ul>
+    <p class="dl-note">A PC has one <span class="val">aat-pro</span> connection: the copy connected last is the one Claude uses. In Claude, name it (&ldquo;use aat-pro to ...&rdquo;) to be sure AAT Pro&rsquo;s calculations are used.</p>
+
+    <h3 class="sub-head" id="claude-use">Using it: examples</h3>
+    <p>Write what you want in your own words, in any language Claude understands, and give the <strong>full path</strong> of the file or folder (WAV files). Name the connection (&ldquo;use aat-pro&rdquo;) so that Claude uses AAT Pro&rsquo;s calculations instead of writing its own.</p>
+
+    <h3 class="sub-head">Look at a recording</h3>
+    <div class="table-wrap">
+      <table class="simple">
+        <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+        <tbody>
+          <tr><td class="item-name">&ldquo;Use aat-pro: what is in D:\line1\unit.wav?&rdquo;</td><td>Channels, sample rate, length and levels.</td></tr>
+          <tr><td class="item-name">&ldquo;Summarise D:\line1\unit.wav&rdquo;</td><td>The AI Summary report: what the recording is, what to look at, figures per channel.</td></tr>
+          <tr><td class="item-name">&ldquo;Plot the spectrum of channel 2&rdquo;</td><td>A spectrum picture and the strongest frequency.</td></tr>
+          <tr><td class="item-name">&ldquo;Give me the third-octave levels of channel 1&rdquo;</td><td>A level per band.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-head">Judge a unit</h3>
+    <div class="table-wrap">
+      <table class="simple">
+        <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+        <tbody>
+          <tr><td class="item-name">&ldquo;Does this sweep pass? D:\line1\sweep.wav&rdquo;</td><td>THD and Rub &amp; Buzz per channel, PASS / FAIL against the limits set in AAT Pro.</td></tr>
+          <tr><td class="item-name">&ldquo;Check it again with THD limit 3% and Rub &amp; Buzz limit 6%&rdquo;</td><td>The same with your limits, for this question only.</td></tr>
+          <tr><td class="item-name">&ldquo;Band check this file with D:\limits\PB1.csv&rdquo;</td><td>Peak and area level per band against a band set saved by AAT Pro (Band Check &gt; Save Bands...).</td></tr>
+          <tr><td class="item-name">&ldquo;Is there a whistle between 2 kHz and 10 kHz, and when?&rdquo;</td><td>Tonal noise events with their times (for recordings without a test tone).</td></tr>
+          <tr><td class="item-name">&ldquo;Run Tonal Teams on channel 1&rdquo;</td><td>PASS / FAIL with the worst frequencies and a picture.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-head">A whole folder</h3>
+    <div class="table-wrap">
+      <table class="simple">
+        <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+        <tbody>
+          <tr><td class="item-name">&ldquo;Go through D:\line1 and list the units to look at&rdquo;</td><td>Every WAV file, the ones to check first.</td></tr>
+          <tr><td class="item-name">&ldquo;Which files in D:\line1 have THD over 2%, and on which channel?&rdquo;</td><td>A list taken from the reports.</td></tr>
+          <tr><td class="item-name">&ldquo;Is the same channel always the problem?&rdquo;</td><td>Claude compares the reports of the files.</td></tr>
+          <tr><td class="item-name">&ldquo;Make a short report of this folder for the line leader, in Chinese&rdquo;</td><td>A written summary of the results.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-head">Teach it good and bad</h3>
+    <div class="table-wrap">
+      <table class="simple">
+        <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+        <tbody>
+          <tr><td class="item-name">&ldquo;Mark D:\line1\good01.wav as good in category PB1 THD&rdquo;</td><td>Remembered for later comparisons (the same memory as the AI Summary).</td></tr>
+          <tr><td class="item-name">&ldquo;Mark this one bad: speaker buzz&rdquo;</td><td>Remembered with your note.</td></tr>
+          <tr><td class="item-name">&ldquo;Compare D:\line1 with the PB1 THD examples&rdquo;</td><td>Which units look like the bad ones or unlike the good ones.</td></tr>
+          <tr><td class="item-name">&ldquo;List what you remember; delete the wrong one&rdquo;</td><td>The examples, and the one you choose removed.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-head">Microphone arrays and chamber</h3>
+    <div class="table-wrap">
+      <table class="simple">
+        <thead><tr><th>Say to Claude</th><th>What you get</th></tr></thead>
+        <tbody>
+          <tr><td class="item-name">&ldquo;Delays and polarity of D:\array\mc4.wav against channel 1&rdquo;</td><td>Multichannel Check: delay, path difference and polarity per channel.</td></tr>
+          <tr><td class="item-name">&ldquo;Compare it with the golden file D:\array\golden.csv&rdquo;</td><td>PASS / FAIL per channel.</td></tr>
+          <tr><td class="item-name">&ldquo;The mics are at (0,0,0), (20,0,0), ... mm. Where is the speaker?&rdquo;</td><td>Direction or position of the source from the delays.</td></tr>
+          <tr><td class="item-name">&ldquo;How much does the default chamber wall reduce noise at 1 kHz?&rdquo;</td><td>Isolation Chamber Sim estimate.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="sub-head">Good to know</h3>
+    <ul>
+      <li><strong>Did it use AAT Pro?</strong> Claude shows the tool it calls (for example <span class="val">aat-pro: sweep_analysis</span>). If no tool call appears, the numbers are not AAT Pro&rsquo;s: say &ldquo;use aat-pro&rdquo;.</li>
+      <li><strong>Limits and settings</strong> are the ones last used in AAT Pro. Set them in the program first.</li>
+      <li><strong>PASS / FAIL</strong> comes only from the tools that have limits. The AI Summary and the good / bad memory are hints.</li>
+      <li><strong>Check what Claude writes</strong> before acting on it: it can misread a result. Ask it to quote the values, or open the file in AAT Pro.</li>
+      <li><strong>Your files:</strong> AatCli reads them on your PC and does not change them; what a tool returns is sent to Claude as part of your conversation. Follow your company&rsquo;s rules for product data.</li>
+      <li>A large folder takes a few seconds per file.</li>
+    </ul>
   </section>
 
   <section class="chapter" id="start">
@@ -758,31 +850,37 @@
   </section>
 
   <section class="chapter" id="whatsnew">
-    <h2>What's new in 1.9.2 (Windows and macOS)</h2>
+    <h2>What's new in 1.9.3 (Windows and macOS)</h2>
     <ul class="plain">
-  <li><strong>AI Summary (experimental):</strong> a button on the home page reads the loaded files and says what each one is, what to look at and the figures per channel, with links that open the matching tool. A hint, not a PASS / FAIL result.</li>
-  <li><strong>Good / Bad memory:</strong> mark recordings Good or Bad in a category; later files of that category are compared with them.</li>
-  <li><strong>Claude (AatCli):</strong> Claude can now use the AI Summary and that memory, go through a whole folder, and run Sweep Analysis, Band Check and Tonal Noise.</li>
-  <li><strong>Multichannel Check:</strong> Skip start leaves out the click at the start of a recording.</li>
-  <li><strong>Microphones:</strong> two microphones are numbered, and there is a Check Mic 2 button.</li>
-  <li><strong>Tools &gt; Spectrogram</strong> (from 1.9.1): a <em>Log frequency axis</em> checkbox (all panels at once; linear is the default), round-number time and frequency labels with tick marks, a mouse read-out of time, frequency and level for the cell under the cursor, and the threshold and black-and-white / colour choice can be changed in the window itself (no new analysis needed).</li>
-</ul>
-  </li>
-  <li><strong>Tools menu</strong> grouped by purpose.</li>
-</ul>
-  </li>
-</ul>
+      <li><strong>Connecting Claude is one step:</strong> the installer has a tick box that does it; the portable version has <span class="val">Connect_to_Claude.bat</span> to double-click. Uninstalling, or <span class="val">Disconnect_from_Claude.bat</span>, removes only that copy&rsquo;s connection. See <a href="#claude">Use it with Claude</a>.</li>
+    </ul>
     <p>Changes in earlier versions are in the <a href="#history">Version history</a>.</p>
   </section>
 
   <section class="chapter" id="history">
     <h2>Version history</h2>
-    <p class="lede">Click a version to see what changed. Downloads on this page are for the current version. 1.9.0, 1.8.8, 1.8.7, 1.8.6, 1.8.5, 1.8.4 and 1.7.1 are still on the GitHub releases page (<a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.9.0">1.9.0</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.8">1.8.8</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.7">1.8.7</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.6">1.8.6</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.5">1.8.5</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.4">1.8.4</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.7.1">1.7.1</a>); the packages of the other earlier versions have been withdrawn.</p>
+    <p class="lede">Click a version to see what changed. Downloads on this page are for the current version. 1.9.2, 1.9.0, 1.8.8, 1.8.7, 1.8.6, 1.8.5, 1.8.4 and 1.7.1 are still on the GitHub releases page (<a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.9.2">1.9.2</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.9.0">1.9.0</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.8">1.8.8</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.7">1.8.7</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.6">1.8.6</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.5">1.8.5</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.8.4">1.8.4</a>, <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.7.1">1.7.1</a>); the packages of the other earlier versions have been withdrawn.</p>
 
     <!-- Newest first. For a new release: add a <details class="release"> block at the top, move "open" to it,
          and mark only that one "Latest". Downloads live on the GitHub release tag AAT_Pro_v<version>; only the latest keeps its links. -->
     <details class="release" open>
-      <summary><span class="rel-ver">1.9.2</span><span class="rel-tag">Latest</span><span class="rel-date">2026-12-13</span></summary>
+      <summary><span class="rel-ver">1.9.3</span><span class="rel-tag">Latest</span><span class="rel-date">2026-12-13</span></summary>
+      <div class="rel-body">
+        <p><em>Windows and macOS 1.9.3.</em></p>
+        <ul class="plain">
+          <li><strong>Connecting Claude is one step:</strong> the installer has a tick box that does it; the portable version has <span class="val">Connect_to_Claude.bat</span> to double-click. Uninstalling, or <span class="val">Disconnect_from_Claude.bat</span>, removes only that copy&rsquo;s connection. See <a href="#claude">Use it with Claude</a>.</li>
+        </ul>
+        <p class="rel-links">
+          <a href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_Setup_1.9.3.exe">Installer (.exe)</a> ·
+          <a href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_Portable_1.9.3.zip">Portable (.zip)</a> ·
+          <a href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_1.9.3_macOS26_arm64.dmg">Mac (.dmg)</a> ·
+          <a href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_1.9.3_macOS26_arm64_portable.zip">Mac portable (.zip)</a> ·
+          <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.9.3">Release notes</a>
+        </p>
+      </div>
+    </details>
+    <details class="release">
+      <summary><span class="rel-ver">1.9.2</span><span class="rel-date">2026-12-13</span></summary>
       <div class="rel-body">
         <p><em>Windows and macOS 1.9.2. The 1.9.1 Spectrogram changes are included below.</em></p>
         <ul class="plain">
@@ -793,13 +891,6 @@
           <li><strong>Microphones:</strong> two microphones are numbered, and there is a Check Mic 2 button.</li>
           <li><strong>Tools &gt; Spectrogram</strong> (from 1.9.1): a <em>Log frequency axis</em> checkbox (all panels at once; linear is the default), round-number time and frequency labels with tick marks, a mouse read-out of time, frequency and level for the cell under the cursor, and the threshold and black-and-white / colour choice can be changed in the window itself (no new analysis needed).</li>
         </ul>
-        <p class="rel-links">
-          <a href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_Setup_1.9.2.exe">Installer (.exe)</a> ·
-          <a href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_Portable_1.9.2.zip">Portable (.zip)</a> ·
-          <a href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_1.9.2_macOS26_arm64.dmg">Mac (.dmg)</a> ·
-          <a href="https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_1.9.2_macOS26_arm64_portable.zip">Mac portable (.zip)</a> ·
-          <a href="https://github.com/AAT-RR/AAT/releases/tag/AAT_Pro_v1.9.2">Release notes</a>
-        </p>
       </div>
     </details>
     <details class="release">
@@ -1090,11 +1181,11 @@
     </div>
 
     <h3 class="sub-head">File checksums (SHA-256)</h3>
-    <p>To confirm a download is complete and unchanged, run <span class="val">Get-FileHash .\AAT_Pro_Setup_1.9.2.exe</span> in PowerShell (on a Mac: <span class="val">shasum -a 256 AAT_Pro_1.9.2_macOS26_arm64.dmg</span> in Terminal) and compare:</p>
-    <pre class="code">AAT_Pro_Setup_1.9.2.exe                   972AEA9E8FB7D750DE4EC901728053157A819B0ABEF7026137ECD3D822993AA0
-AAT_Pro_Portable_1.9.2.zip                A9248370C71995708F60D65371E5BA2B33390501B525C91B09C79E07149D48C8
-AAT_Pro_1.9.2_macOS26_arm64.dmg           1FABD863997DDFA07399537386566749D442C4ECF94C35C9B9B05E1ACC4DF378
-AAT_Pro_1.9.2_macOS26_arm64_portable.zip  D200A210E3C8FBF7A9AC954D3A78DDFC6775C9FBEBD474006A3FE30E3112BFA0</pre>
+    <p>To confirm a download is complete and unchanged, run <span class="val">Get-FileHash .\AAT_Pro_Setup_1.9.3.exe</span> in PowerShell (on a Mac: <span class="val">shasum -a 256 AAT_Pro_1.9.3_macOS26_arm64.dmg</span> in Terminal) and compare:</p>
+    <pre class="code">AAT_Pro_Setup_1.9.3.exe                   268F4804214687D9EC0579B88A3CD0FC00F7BC91CF1E1EB2ADE7435D88FF5139
+AAT_Pro_Portable_1.9.3.zip                C01899D30F8D27D2318809B613EAA0EA58D10ADBFC4D0F62EB426CF72EE1C39B
+AAT_Pro_1.9.3_macOS26_arm64.dmg           4A62D5E78ADCA8DE88D40562C5F51E8517BD7E09AA90D923992A587D44E132D5
+AAT_Pro_1.9.3_macOS26_arm64_portable.zip  C7936A8B0F4357AFBAE17FB30C2008B9B1244BF6E56C8C995EEA2134565ABA36</pre>
   </section>
 
   <section class="chapter" id="open-source">
@@ -1142,7 +1233,7 @@ AAT_Pro_1.9.2_macOS26_arm64_portable.zip  D200A210E3C8FBF7A9AC954D3A78DDFC6775C9
   </section>
 
   <footer>
-    AAT Pro 1.9.2 (Windows and macOS) · <a href="guide/how_to_use.html">User Guide</a> · <a href="#open-source">Open-source software</a> · <a href="https://github.com/AAT-RR/AAT/releases">All releases</a> · <a href="classic.html">Classic AAT</a>
+    AAT Pro 1.9.3 (Windows and macOS) · <a href="guide/how_to_use.html">User Guide</a> · <a href="#open-source">Open-source software</a> · <a href="https://github.com/AAT-RR/AAT/releases">All releases</a> · <a href="classic.html">Classic AAT</a>
   </footer>
 
 </main>

@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.9.2 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: 1.9.3 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,10 +10,10 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.9.2.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_Setup_1.9.2.exe) — Windows installer | You can install software on the PC (19.5 MB) |
-| [`AAT_Pro_Portable_1.9.2.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_Portable_1.9.2.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (24.2 MB) |
-| [`AAT_Pro_1.9.2_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_1.9.2_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (40.5 MB) |
-| [`AAT_Pro_1.9.2_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.2/AAT_Pro_1.9.2_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (36.3 MB) |
+| [`AAT_Pro_Setup_1.9.3.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_Setup_1.9.3.exe) — Windows installer | You can install software on the PC (19.5 MB) |
+| [`AAT_Pro_Portable_1.9.3.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_Portable_1.9.3.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (24.2 MB) |
+| [`AAT_Pro_1.9.3_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_1.9.3_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (41 MB) |
+| [`AAT_Pro_1.9.3_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.3/AAT_Pro_1.9.3_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (37 MB) |
 
 The two Windows files contain the same program; you only need one. Windows 10 or 11, 64-bit, no administrator rights needed. The Mac version is not signed with an Apple developer certificate, so the first start needs one extra step — see the [Mac first-start instructions](https://aat-rr.github.io/AAT/#mac-first-run).
 
@@ -28,6 +28,12 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 - **Production checks** — Speech Test, Band Check, Scan Test and Stimulus Response Test, a golden reference for delay checks, and Audio Precision step tables (CSV).
 - **Design simulators** — Isolation Chamber Sim and DOA Phase Budget Sim. These are estimates, not product data.
 - **Reports** — save plots as images, data as CSV, and several results as one PDF.
+
+## What's new in 1.9.3 (Windows and macOS)
+
+- **Connecting Claude is one step:** the installer has a tick box that does it; the portable version has Connect_to_Claude.bat to double-click. Uninstalling, or Disconnect_from_Claude.bat, removes only that copy's connection.
+
+---
 
 ## What's new in 1.9.2 (Windows and macOS)
 
