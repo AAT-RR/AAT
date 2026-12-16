@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.9.4 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: 1.9.5 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,10 +10,10 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.9.4.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.4/AAT_Pro_Setup_1.9.4.exe) — Windows installer | You can install software on the PC (19.5 MB) |
-| [`AAT_Pro_Portable_1.9.4.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.4/AAT_Pro_Portable_1.9.4.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (24.2 MB) |
-| [`AAT_Pro_1.9.4_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.4/AAT_Pro_1.9.4_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (41 MB) |
-| [`AAT_Pro_1.9.4_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.4/AAT_Pro_1.9.4_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (37 MB) |
+| [`AAT_Pro_Setup_1.9.5.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.5/AAT_Pro_Setup_1.9.5.exe) — Windows installer | You can install software on the PC (19.5 MB) |
+| [`AAT_Pro_Portable_1.9.5.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.5/AAT_Pro_Portable_1.9.5.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (24.2 MB) |
+| [`AAT_Pro_1.9.5_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.5/AAT_Pro_1.9.5_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (41 MB) |
+| [`AAT_Pro_1.9.5_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.5/AAT_Pro_1.9.5_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (37 MB) |
 
 The two Windows files contain the same program; you only need one. Windows 10 or 11, 64-bit, no administrator rights needed. The Mac version is not signed with an Apple developer certificate, so the first start needs one extra step — see the [Mac first-start instructions](https://aat-rr.github.io/AAT/#mac-first-run).
 
@@ -30,6 +30,18 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 - **Reports** — save plots as images, data as CSV, and several results as one PDF.
 
 
+
+## What's new in 1.9.5 (Windows and macOS)
+
+- **Effects menu** (new): **Invert Polarity** (flips the sign of the samples, to check the polarity of a mic or speaker chain) and **Reverse** (plays the samples backwards). Both work on the ticked channels and either add the result to Loaded Files or save it as a WAV file.
+- **Analyze menu** (was Tools) has only the analysis items. Merge Mono WAVs, Split Multi-Channel WAV and Convert Audio Format moved to File; Refresh Audio Devices to Record & Play; Unit Converter to Design.
+- **Design menu** grouped: microphone designs first, then speakers, chambers and the reference pages.
+- **AAT logo** on the upper right of each large chart, 3D view and drawn diagram, and on the home page. Saved pictures do not carry it.
+- **Mems Mic Design:** settings in six sections that open and close; one to four mics; a Reference mic selector at the graphs; the Teaching Figure tab is now Port Resonance; Reset view puts back the starting view; hover help throughout.
+- The window title is now AAT Pro - Audio Analysis & Test Suite.
+
+---
+
 ## What's new in 1.9.4 (Windows and macOS)
 
 - **Crosstalk (new, Tools menu):** channel-to-channel leakage of a multi-channel recording in which the channels were driven one at a time, as a coloured matrix with a timeline, spectra, an optional limit and CSV export.
@@ -38,7 +50,6 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 - **Computer Information** opens the recordings, settings and log folders with one click. On the Mac, recordings are saved in Documents/AAT/recordings.
 
 ---
-
 ## What's new in 1.9.3 (Windows and macOS)
 
 - **Connecting Claude is one step:** the installer has a tick box that does it; the portable version has Connect_to_Claude.bat to double-click. Uninstalling, or Disconnect_from_Claude.bat, removes only that copy's connection.
