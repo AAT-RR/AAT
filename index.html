@@ -617,6 +617,7 @@
         <h4>Option C — Mac</h4>
         <ol>
           <li>Double-click <span class="val">AAT_Pro_1.9.8_macOS26_arm64.dmg</span> and drag <strong>AAT_Pro</strong> into the <strong>Applications</strong> folder.</li>
+          <li>When you update from an earlier version, macOS asks for microphone access once more. Your settings and license stay.</li>
           <li>Allow the app to run once, using one of the two methods <a href="#mac-first-run">below</a>. macOS may block the first start.</li>
           <li>The first time you record, macOS asks for microphone access — click <strong>Allow</strong>.</li>
         </ol>
@@ -859,6 +860,7 @@
       <li><strong>Distortion &amp; Noise (THD+N):</strong> a drop-out in a sweep, or a channel that cannot be measured, fails a limit; long recordings need much less memory.</li>
       <li><strong>DOA Analysis:</strong> a source straight ahead is handled; coordinate files saved by Excel with semicolons or decimal commas are read.</li>
       <li><strong>Recording:</strong> lost samples are reported; if the input device stops, what was recorded is kept.</li>
+      <li><strong>Mac, when updating:</strong> macOS asks for microphone access once more (the app has a new internal identifier). Settings and the license stay.</li>
       <li><strong>Fixes:</strong> a damaged settings file no longer stops the program from starting; closing Convert Audio Format during a conversion no longer crashes; WAV files whose header claims too much are read at the correct level; a WAV that cannot be saved completely is reported; limit tables with <span class="val">1,000</span> or three points import correctly; Split Multi-Channel asks before replacing files.</li>
     </ul>
     <p>Changes in earlier versions are in the <a href="#history">Version history</a>.</p>
@@ -882,6 +884,7 @@
           <li><strong>Distortion &amp; Noise (THD+N):</strong> a drop-out in a sweep, or a channel that cannot be measured, fails a limit; long recordings need much less memory.</li>
           <li><strong>DOA Analysis:</strong> a source straight ahead is handled; coordinate files saved by Excel with semicolons or decimal commas are read.</li>
           <li><strong>Recording:</strong> lost samples are reported; if the input device stops, what was recorded is kept.</li>
+          <li><strong>Mac, when updating:</strong> macOS asks for microphone access once more (the app has a new internal identifier). Settings and the license stay.</li>
           <li><strong>Fixes:</strong> a damaged settings file no longer stops the program from starting; closing Convert Audio Format during a conversion no longer crashes; WAV files whose header claims too much are read at the correct level; a WAV that cannot be saved completely is reported; limit tables with <span class="val">1,000</span> or three points import correctly; Split Multi-Channel asks before replacing files.</li>
         </ul>
         <p class="rel-links">
@@ -1272,8 +1275,8 @@
     <p>To confirm a download is complete and unchanged, run <span class="val">Get-FileHash .\AAT_Pro_Setup_1.9.8.exe</span> in PowerShell (on a Mac: <span class="val">shasum -a 256 AAT_Pro_1.9.8_macOS26_arm64.dmg</span> in Terminal) and compare:</p>
     <pre class="code">AAT_Pro_Setup_1.9.8.exe                   66C09F2F5A1CFEDE1691A24E59E54682ECC2EFA81B7108CB19C7948082C0BE9A
 AAT_Pro_Portable_1.9.8.zip                E504167627A21DC43B083B6340BD60577DC3FB49B4438D79DF951E4ADF7C40B8
-AAT_Pro_1.9.8_macOS26_arm64.dmg           413505D6243E74BC2AF778A5F2CD7F58A8F38EC72577B5ABBC4F52E704D31B5C
-AAT_Pro_1.9.8_macOS26_arm64_portable.zip  F7238D4FB33FE6339081B3A4DBBCDAE486ACA6A93239530EAE3F5293C55A4C68</pre>
+AAT_Pro_1.9.8_macOS26_arm64.dmg           6015EF1953721E4C729C291F9819118FF8730A3E5AEB2F3C1EF5606897CC4D58
+AAT_Pro_1.9.8_macOS26_arm64_portable.zip  FB8204B8689799546BFCCDA0BC0D4E2EF26C7484AA21EC29A3813F0865EACED7</pre>
   </section>
 
   <section class="chapter" id="open-source">

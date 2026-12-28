@@ -34,6 +34,20 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 
 ---
 
+## What's new in 1.9.8 (Windows and macOS)
+
+- **Changed verdict:** a recording with no signal (silence, a dead or unplugged input) or with damaged samples is now **FAIL** in Tonal Teams, Tonal Noise and Band Check. Before, it passed.
+- **Isolation Chamber Sim:** import the product's shape from an STL file (also the box and door), place microphones from a coordinate file, tip the product, a **Test distance** page, an estimate of the product's surface effect, **Export report (HTML)** and **Export 3D (STEP)**.
+- **DOA Phase Budget Sim:** Export report (HTML).
+- **Loaded Files:** Rename..., and double-click to play.
+- **Distortion & Noise (THD+N):** a drop-out in a sweep, or a channel that cannot be measured, fails a limit; long recordings need much less memory.
+- **DOA Analysis:** a source straight ahead is handled; coordinate files saved by Excel with semicolons or decimal commas are read.
+- **Recording:** lost samples are reported; if the input device stops, what was recorded is kept.
+- **Mac, when updating:** macOS asks for microphone access once more (the app has a new internal identifier). Settings and the license stay.
+- **Fixes:** a damaged settings file no longer stops the program from starting; closing Convert Audio Format during a conversion no longer crashes; WAV files whose header claims too much are read at the correct level; a WAV that cannot be saved completely is reported; limit tables with `1,000` or three points import correctly; Split Multi-Channel asks before replacing files.
+
+---
+
 ## What's new in 1.9.7 (Windows and macOS)
 
 - **Distortion & Noise (THD+N), new tool:** THD+N, THD, harmonics, noise, SINAD and level of a steady tone, stepped sine, sweep or level ramp; no reference file needed. Limits with PASS / FAIL, comparison curves, CSV and PDF report.
