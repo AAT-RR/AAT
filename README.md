@@ -1,6 +1,6 @@
 # AAT Pro — Audio Analysis Tool for Windows and macOS
 
-**Latest version: 1.9.8 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
+**Latest version: 1.9.9 (Windows and macOS)** · [Website](https://aat-rr.github.io/AAT/) · [User Guide](https://aat-rr.github.io/AAT/guide/how_to_use.html) · [All releases](https://github.com/AAT-RR/AAT/releases)
 
 AAT Pro is a desktop application for recording, viewing and analysing audio for acoustic engineering, product validation and production-line testing. Load or record a WAV file, pick a channel, and every chart, meter and analysis tool works on that signal.
 
@@ -10,10 +10,10 @@ AAT Pro is a desktop application for recording, viewing and analysing audio for 
 
 | File | Choose it when |
 |---|---|
-| [`AAT_Pro_Setup_1.9.8.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.8/AAT_Pro_Setup_1.9.8.exe) — Windows installer | You can install software on the PC (20.2 MB) |
-| [`AAT_Pro_Portable_1.9.8.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.8/AAT_Pro_Portable_1.9.8.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (25.1 MB) |
-| [`AAT_Pro_1.9.8_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.8/AAT_Pro_1.9.8_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (43 MB) |
-| [`AAT_Pro_1.9.8_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.8/AAT_Pro_1.9.8_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (38 MB) |
+| [`AAT_Pro_Setup_1.9.9.exe`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.9/AAT_Pro_Setup_1.9.9.exe) — Windows installer | You can install software on the PC (20.2 MB) |
+| [`AAT_Pro_Portable_1.9.9.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.9/AAT_Pro_Portable_1.9.9.zip) — Windows portable | The PC is locked down, or you want to run from a USB drive. Unzip and run (25.1 MB) |
+| [`AAT_Pro_1.9.9_macOS26_arm64.dmg`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.9/AAT_Pro_1.9.9_macOS26_arm64.dmg) — Mac | Apple silicon (M1 or newer), macOS 26 or newer (43 MB) |
+| [`AAT_Pro_1.9.9_macOS26_arm64_portable.zip`](https://github.com/AAT-RR/AAT/releases/download/AAT_Pro_v1.9.9/AAT_Pro_1.9.9_macOS26_arm64_portable.zip) — Mac portable | Same Mac, without moving the app into Applications. Run the included `First_Run.command` (38 MB) |
 
 The two Windows files contain the same program; you only need one. Windows 10 or 11, 64-bit, no administrator rights needed. The Mac version is not signed with an Apple developer certificate, so the first start needs one extra step — see the [Mac first-start instructions](https://aat-rr.github.io/AAT/#mac-first-run).
 
@@ -31,6 +31,13 @@ Checksums (SHA-256) and step-by-step install instructions are on the [website](h
 
 
 
+
+---
+
+## What's new in 1.9.9 (Windows and macOS)
+
+- **Isolation Chamber Sim, Test distance:** optional **Mouth's clean limit** — the loudest level the mouth simulator reaches within its distortion limit. Distances that need more are marked red, and the page, CSV and report say how far the target level allows.
+- **How to Use:** what the mouth's clean limit means and how to measure it; corrections.
 
 ---
 
